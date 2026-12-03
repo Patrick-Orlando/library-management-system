@@ -1,131 +1,3 @@
-Patrick-Orlando
-library-management-system
-Repository navigation
-Code
-Issues
-9
- (9)
-Pull requests
-Agents
-Actions
-Projects
-Security and quality
-Insights
-Settings
-Files
-Go to file
-t
-T
-README.md
-library-management-system
-/
-README.md
-in
-main
-
-Edit
-
-Preview
-Indent mode
-
-Spaces
-Indent size
-
-2
-Line wrap mode
-
-Soft wrap
-Editing README.md file contents
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
-21
-22
-23
-24
-25
-26
-27
-28
-29
-30
-31
-32
-33
-34
-35
-36
-37
-38
-39
-40
-41
-42
-43
-44
-45
-46
-47
-48
-49
-50
-51
-52
-53
-54
-55
-56
-57
-58
-59
-60
-61
-62
-63
-64
-65
-66
-67
-68
-69
-70
-71
-72
-73
-74
-75
-76
-77
-78
-79
-80
-81
-82
-83
-84
-85
-86
-87
-88
-89
-90
 # Bibliothek
 
 Eine Konsolenanwendung in C++, mit der Bücher in einer Bibliothek registriert, ausgeliehen, zurückgegeben und bewertet werden können. Die Anwendung erfasst außerdem, wie oft ein Buch ausgeliehen wurde und wie die Durchschnittsbewertung ausfällt.
@@ -216,6 +88,13 @@ Nach dem Start erscheint ein Menü. Mit der Nummer wählst du eine Funktion aus,
 ```
 
 Beim Start enthält der Katalog sechs Bücher. Medien werden über ihre Nummer im Katalog angesprochen, die du bei "Katalog anzeigen" oder "Medium suchen" siehst.
-Use Control + Shift + m to toggle the tab key moving focus. Alternatively, use esc then tab to move to the next interactive element on the page.
-Keine ausgewählt
-Attach files by dragging & dropping, selecting or pasting them.
+
+## Hinweise und Einschränkungen
+
+- Es gibt einen festen Benutzer ("Peter") mit 30 Tagen Leihdauer.
+- Wird ein Buch registriert, dessen Titel schon im Katalog steht, werden nur die Exemplare addiert.
+- Es lassen sich nur Exemplare entfernen, die gerade nicht ausgeliehen sind.
+- Nach dem Entfernen eines Buches aus dem Katalog rücken die Nummern der folgenden Bücher nach.
+- Bei mehreren ausgeliehenen Exemplaren wird nur der zuletzt eingetragene Ausleiher angezeigt.
+- Die Datumsrechnung ist vereinfacht und geht von Monaten mit 30 Tagen aus.
+- Die Daten werden nicht gespeichert und sind nach dem Beenden verloren.
